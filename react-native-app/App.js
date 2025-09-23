@@ -1,5 +1,7 @@
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
+import { NavigationContainer } from '@react-navigation/native';
+import AppNavigator from './AppNavigator'; // Adjust path if needed
 
 export default function App() {
   return (
@@ -9,6 +11,14 @@ export default function App() {
   );
 }
 
+const App = () => {
+  return (
+    <NavigationContainer>
+      <AppNavigator />
+    </NavigationContainer>
+  );
+};
+
 const styles = StyleSheet.create({
   container: {
     flex: 1,
@@ -17,3 +27,6 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
 });
+
+
+
